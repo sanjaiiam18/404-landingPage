@@ -2,7 +2,6 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { disablePageScroll, enablePageScroll } from "scroll-lock";
 
-import { brainwave } from "../assets";
 import MenuSvg from "../assets/svg/MenuSvg";
 import { links } from "../config";
 import { navigation } from "../constants";
@@ -37,14 +36,9 @@ const Header = () => {
       }`}
     >
       <div className="flex items-center px-5 lg:px-7.5 xl:px-10 max-lg:py-4">
-        <a className="block w-[12rem] xl:mr-8" href="#hero">
-          <img
-            src={brainwave}
-            width={190}
-            height={40}
-            alt="Brainwave"
-            className="pointer-events-none select-none"
-          />
+        <a className="block w-[12rem] xl:mr-8 font-code font-bold text-2xl tracking-wider text-n-1 hover:text-color-1 transition-colors" href="#hero">
+          <span className="text-color-1">404</span>app
+          <span className="ml-2 px-1.5 py-0.5 text-xs bg-color-1 text-n-8 rounded font-semibold uppercase align-middle">CLI</span>
         </a>
 
         <nav
